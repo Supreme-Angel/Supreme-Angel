@@ -11,6 +11,16 @@
 
 [AtaBook](https://sweetbloodyx.atabook.org/) ✦ [Pronouns](https://pronouns.cc/@Supreme-Angel) ✦ [guns lol](https://guns.lol/supremeangel)
 
+<details>
+<summary>main interests</summary>
+
+  $\color{#9C152D}{\text{ULTRAKILL}}$ ,$\color{#272D3A}{\text{LOOK OUTSIDE}}$ ,$\color{#875B5E}{\text{BOISVERT}}$ , $\color{#84C398}{\text{MCYT}}$
+
+might add sum more #multifandom core
+
+
+</details>
+
 
 </div>
 
