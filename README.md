@@ -21,6 +21,17 @@ might add sum more #multifandom core
 
 </details>
 
+<details>
+<summary>ficktionkins</summary>
+$\color{#FFE89D}{\text{Gabriel ULTRAKILL}}$
+  $\color{#9FB1B6}{\text{Minos prime ULTRAKILL}}$
+  $\color{#9FA1E8}{\text{Mirage ULTRAKILL}}$
+  $\color{#594878}{\text{Lyle Look Outside}}$
+  $\color{#849590}{\text{Oguri Cap Uma musume}}$
+  $\color{#FF995A}{\text{Don Quixote Limbus Company}}$
+  
+</details>
+
 
 </div>
 
