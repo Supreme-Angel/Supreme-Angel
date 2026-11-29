@@ -41,6 +41,11 @@ $\color{#88CEE4}{\text{Climber law of talos/endzone}}$
   
 </details>
 
+<details>
+<summary>stamps</summary>
+  wip go awayy
+  
+![Alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/21f1d9ed6ba88ffa319448f2439f77a9c9d32a4b/Tumblr_l_549632413318410.gif)
 
 </div>
 
