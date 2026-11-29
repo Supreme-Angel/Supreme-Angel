@@ -14,7 +14,7 @@
 <details>
 <summary>main interests</summary>
 
-  $\color{#9C152D}{\text{ULTRAKILL}}$ , $\color{#272D3A}{\text{LOOK OUTSIDE}}$ , $\color{#875B5E}{\text{BOISVERT}}$ , $\color{#84C398}{\text{MCYT}}$ , $\color{#FF9E6A}{\text{LIMBUS COMPANY}}$
+  $\color{#9C152D}{\text{ULTRAKILL}}$ , $\color{#272D3A}{\text{LOOK OUTSIDE}}$ , $\color{#875B5E}{\text{BOISVERT}}$ , $\color{#84C398}{\text{MCYT}}$ , $\color{#FF9E6A}{\text{LIMBUS COMPANY}}$ , $\color{#FF6AD0}{\text{UMA MUSUME}}$
 
 might add sum more #multifandom core
 
