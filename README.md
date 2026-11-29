@@ -14,7 +14,8 @@
 <details>
 <summary>main interests</summary>
 
-  $\color{#9C152D}{\text{ULTRAKILL}}$ , $\color{#272D3A}{\text{LOOK OUTSIDE}}$ , $\color{#875B5E}{\text{BOISVERT}}$ , $\color{#84C398}{\text{MCYT}}$ , $\color{#FF9E6A}{\text{LIMBUS COMPANY}}$ , $\color{#FF6AD0}{\text{UMA MUSUME}}$
+  $\color{#9C152D}{\text{ULTRAKILL}}$ , $\color{#272D3A}{\text{LOOK OUTSIDE}}$ , $\color{#875B5E}{\text{BOISVERT}}$ , $\color{#84C398}{\text{MCYT}}$ , $\color{#FF9E6A}{\text{LIMBUS COMPANY}}$ , $\color{#FF6AD0}{\text{UMA MUSUME}}$ , 
+$\color{772929}{\text{LAW OF TALOS/ENDZONE}}$
 
 might add sum more #multifandom core
 
@@ -35,6 +36,8 @@ $\color{#594878}{\text{Lyle Look Outside}}$
 $\color{#849590}{\text{Oguri Cap Uma musume}}$
   
 $\color{#FF995A}{\text{Don Quixote Limbus Company}}$
+
+$\color{#88CEE4}{\text{Climber law of talos/endzone}}$
   
 </details>
 
