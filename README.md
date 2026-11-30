@@ -41,11 +41,17 @@ $\color{#88CEE4}{\text{Climber law of talos/endzone}}$
   
 </details>
 
-<details>
-<summary>stamps</summary>
-  wip go awayy
-  
-![Alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/21f1d9ed6ba88ffa319448f2439f77a9c9d32a4b/Tumblr_l_549632413318410.gif) ![alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/8e3dadad9923d09d2f263fd54a8500c14cdbfe28/Tumblr_l_549637363557714.gif)
+ <details>
+  <summary>nominations</summary>
+
+   [@piddlesjet](https://github.com/piddlesjet) 's Minos prime , [@Knox-Event](https://github.com/Knox-Event) , [@pt-everypony](https://github.com/pt-everypony) , [@THE-TEMPIST](https://github.com/pt-THE-TEMPIST) , [@casinotown](https://github.com/casinotown) , [@Ponytowns-rewards](https://github.com/Ponytowns-rewards) , [@pt-heavyfictkin](https://github.com/pt-heavyfictkin) , [@PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall) , [@pt-fashion](https://github.com/pt-fashion) , [@Pt-walk-of-fame](https://github.com/Pt-walk-of-fame) 's Gabriel ultrakill
+ 
+tysm so much !! 
+
+![alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/eae7bf0f749e96dd7a0e6ec92eeeb4dea0709618/Tumblr_l_549657450633700.jpg) ![alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/d2eefea29ec44a1dd0ddbf074d22899b69757748/Tumblr_l_618631445141634.jpg)
+</details>
+
+
 
 </div>
 
