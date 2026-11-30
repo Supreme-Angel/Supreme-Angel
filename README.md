@@ -1,4 +1,7 @@
 #wip
+
+![alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9b2497152f04e9db994140de8cc4955b3b2ef60b/Tumblr_l_649274067333025.gif) ![alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9b2497152f04e9db994140de8cc4955b3b2ef60b/Tumblr_l_649272509862872.gif)
+
 <p align="center">
   <img src="https://hits.sh/github.com/Supreme-Angel/Supreme-Angel.svg?style=plastic&label=Machines&extraCount=120&color=64b6bd&labelColor=1f3551&logo=Slig)](https://hits.sh/github.com/Supreme-Angel/Supreme-Angel/" alt="Hits">
 </p>
