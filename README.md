@@ -11,7 +11,7 @@
 
 ![Alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/b086022db0ab353e647a11ad410112f56ddb49b4/Untitled5.2026.09.30-21.33.1_20261201102443.png)
 ![alt text](https://github.com/Supreme-Angel/Wip/blob/96b16cbd4a12788f23cb1c7088f12f9c1ec9ace4/Untitled13_20261001103045.png)
- $\color{#71A4B0}{\text{ultrakill fandom iwec bye}}$
+ $\color{#71A4B0}{\text{hi Gabriel yumeshipers iwec /no I don't yumeship}}$
 
 <div align="center">
 
