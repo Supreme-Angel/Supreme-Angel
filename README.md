@@ -52,7 +52,13 @@ $\color{#EF1B34}{\text{EGO working hours}}$
  <details>
   <summary>nominations</summary>
 
-   [@piddlesjet](https://github.com/piddlesjet) 's Minos prime , [@Knox-Event](https://github.com/Knox-Event) , [@pt-everypony](https://github.com/pt-everypony) , [@THE-TEMPIST](https://github.com/pt-THE-TEMPIST) , [@casinotown](https://github.com/casinotown) , [@Ponytowns-rewards](https://github.com/Ponytowns-rewards) , [@pt-heavyfictkin](https://github.com/pt-heavyfictkin) , [@PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall) , [@pt-fashion](https://github.com/pt-fashion) , [@Pt-walk-of-fame](https://github.com/Pt-walk-of-fame) 's Gabriel ultrakill
+   [@piddlesjet](https://github.com/piddlesjet) 's Minos prime , [@Knox-Event](https://github.com/Knox-Event) , [@pt-everypony](https://github.com/pt-everypony) , [@THE-TEMPIST](https://github.com/pt-THE-TEMPIST) , [@casinotown](https://github.com/casinotown) , [@Ponytowns-rewards](https://github.com/Ponytowns-rewards) , [@pt-heavyfictkin](https://github.com/pt-heavyfictkin) , [@PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall) , [@pt-fashion](https://github.com/pt-fashion) , [@Pt-walk-of-fame](https://github.com/Pt-walk-of-fame) 's Gabriel ultrakill 
+   <p align="center">
+  <a href="https://github.com/music-town">
+    <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/dcd0a2a577f0c2c98e3e296c634c58e2690b774b/Untitled156_20261204072040.png" alt="Alt text" width="300" />
+  </a>
+</p>
+
  
 tysm so much !! 
 
