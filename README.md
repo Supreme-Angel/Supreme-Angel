@@ -58,7 +58,11 @@ $\color{#EF1B34}{\text{EGO working hours}}$
     <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/dcd0a2a577f0c2c98e3e296c634c58e2690b774b/Untitled156_20261204072040.png" alt="Alt text" width="300" />
   </a>
 </p>
-
+<p align="center">
+  <a href="https://github.com/pt-everypony">
+    <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/3f4abc199879b9ca5a7c1724302c302943d57e8b/Untitled158_20261206093618.png" alt="Alt text" width="300" />
+  </a>
+</p>
  
 tysm so much !! 
 
