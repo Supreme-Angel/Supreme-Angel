@@ -15,7 +15,7 @@
 
 <div align="center">
 
-[AtaBook](https://sweetbloodyx.atabook.org/) ✦ [Pronouns](https://pronouns.cc/@Supreme-Angel) ✦ [guns lol](https://guns.lol/supremeangel)
+[AtaBook](https://sweetbloodyx.atabook.org/) ✦ [Pronouns](https://pronouns.cc/@Supreme-Angel) ✦ [guns lol](https://guns.lol/supremeangel) ✦ [Straw](https://gabriel-ultrakill.straw.page)
 
 <details>
 <summary>main interests</summary>
