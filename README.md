@@ -12,7 +12,7 @@
 ![Alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9d8c098736de737496ed2a3521879b9d8be22b02/3dgifmaker79928.gif)
  $\color{#71A4B0}{\text{i am spiny gabriel}}$
 
- $\color{#71A4B0}{\text{hello I am autistic bare with me :)}}$ $\color{#71A4B0}{\text{so pls if I have any dni}}$ $\color{#71A4B0}{\text{do the rights to leave me alone}}$$\color{#71A4B0}{\text{with my friends thank you}}$ 
+ $\color{#71A4B0}{\text{hello I am autistic bare with me :)}}$ $\color{#71A4B0}{\text{so pls if I have any dni}}$ $\color{#71A4B0}{\text{do the rights to leave me alone}}$ $\color{#71A4B0}{\text{with my friends thank you}}$ 
  
  <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/d53d902dcfba8c0fcde5ffa14874d2a9513ad7f9/3dgifmaker98395.gif" width="90" alt="Description of image">
 
