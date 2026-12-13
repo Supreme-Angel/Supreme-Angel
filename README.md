@@ -12,6 +12,8 @@
 ![Alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9d8c098736de737496ed2a3521879b9d8be22b02/3dgifmaker79928.gif)
  $\color{#71A4B0}{\text{i am spiny gabriel}}$
 
+ $\color{#71A4B0}{\text{hello I am autistic bare with me :) so pls if I have any dni do the rights to leave me alone with my friends thank you}}$
+
 <div align="center">
 
 [AtaBook](https://sweetbloodyx.atabook.org/) ✦ [Pronouns](https://pronouns.cc/@Supreme-Angel) ✦ [guns lol](https://guns.lol/supremeangel) ✦ [Straw](https://gabriel-ultrakill.straw.page)
