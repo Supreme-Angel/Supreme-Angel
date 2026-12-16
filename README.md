@@ -13,6 +13,9 @@
  $\color{#71A4B0}{\text{i am spiny gabriel}}$
 
  $\color{#71A4B0}{\text{hello I am autistic bare with me :)}}$ $\color{#71A4B0}{\text{so pls if I have any dni}}$ $\color{#71A4B0}{\text{do the rights to leave me alone.}}$ $\color{#71A4B0}{\text{I'm also up to making friends but}}$ $\color{#71A4B0}{\text{im not much of a talker I rather cuddle or offtab,}}$ $\color{#71A4B0}{\text{unless smth interesting is happening}}$
+
+$\color{#71A4B0}{\text{I like to go on docks to roleplay :P,}}$ $\color{#71A4B0}{\text{im a cuddle lover person,}}$ $\color{#71A4B0}{\text{I like killer robots like V1 ultrakill.}}$ $\color{#71A4B0}{\text{pls do not baby me I do not like it unless partner}}$
+
  
  <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/d53d902dcfba8c0fcde5ffa14874d2a9513ad7f9/3dgifmaker98395.gif" width="90" alt="Description of image">
 
