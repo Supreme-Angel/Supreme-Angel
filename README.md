@@ -16,6 +16,7 @@
 
 $\color{#71A4B0}{\text{I like to go on docks to roleplay :P,}}$ $\color{#71A4B0}{\text{im a cuddle lover person,}}$ $\color{#71A4B0}{\text{I like killer robots like V1 ultrakill.}}$ $\color{#71A4B0}{\text{pls do not baby me I do not like it unless partner}}$
 
+$\color{#71A4B0}{\text{I love my friends my partner they are very special to me}}$ $\color{#71A4B0}{\text{they make me happy everytime!}}$
  
  <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/d53d902dcfba8c0fcde5ffa14874d2a9513ad7f9/3dgifmaker98395.gif" width="90" alt="Description of image">
 
