@@ -14,7 +14,7 @@
 
  $\color{#71A4B0}{\text{hello I am autistic bare with me :)}}$ $\color{#71A4B0}{\text{so pls if I have any dni}}$ $\color{#71A4B0}{\text{do the rights to leave me alone.}}$ $\color{#71A4B0}{\text{I'm also up to making friends but}}$ $\color{#71A4B0}{\text{im not much of a talker I rather cuddle or offtab,}}$ $\color{#71A4B0}{\text{unless smth interesting is happening}}$
 
-$\color{#71A4B0}{\text{I like to go on docks to roleplay :P,}}$ $\color{#71A4B0}{\text{im a cuddle lover person,}}$ $\color{#71A4B0}{\text{I like killer robots like V1 ultrakill.}}$ $\color{#71A4B0}{\text{pls do not baby me I do not like it unless partner}}$
+$\color{#71A4B0}{\text{I like to go on docks to roleplay,}}$ $\color{#71A4B0}{\text{im a cuddle lover person,}}$ $\color{#71A4B0}{\text{I like blood fueled machine like V1 and V2 ultrakill.}}$ $\color{#71A4B0}{\text{pls do not baby me I do not like it unless partner}}$
 
 $\color{#71A4B0}{\text{I love my friends my partner they are very special to me}}$ $\color{#71A4B0}{\text{they make me happy everytime!}}$
  
