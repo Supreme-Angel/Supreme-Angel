@@ -10,13 +10,13 @@
 </p>
 
 ![Alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9d8c098736de737496ed2a3521879b9d8be22b02/3dgifmaker79928.gif)
- $\color{#71A4B0}{\text{i am spiny gabriel}}$
+ $\color{#71A4B0}{\text{spinning gabriel yo thats me}}$
 
- $\color{#71A4B0}{\text{hello I am autistic bare with me :)}}$ $\color{#71A4B0}{\text{so pls if I have any dni}}$ $\color{#71A4B0}{\text{do the rights to leave me alone.}}$ $\color{#71A4B0}{\text{I'm also up to making friends but}}$ $\color{#71A4B0}{\text{im not much of a talker I rather cuddle or offtab,}}$ $\color{#71A4B0}{\text{unless smth interesting is happening}}$
+ $\color{#71A4B0}{\text{hello I am autistic bare with me.}}$ $\color{#71A4B0}{\text{so pls if I have any dni}}$ $\color{#71A4B0}{\text{do the rights to leave me alone.}}$ $\color{#71A4B0}{\text{I'm also up to making friends but}}$ $\color{#71A4B0}{\text{im not much of a talker I rather cuddle or offtab,}}$ $\color{#71A4B0}{\text{unless smth interesting is happening}}$
 
 $\color{#71A4B0}{\text{I like to go on docks to roleplay,}}$ $\color{#71A4B0}{\text{im a cuddle lover person,}}$ $\color{#71A4B0}{\text{I like blood fueled machine like V1 and V2 ultrakill.}}$ $\color{#71A4B0}{\text{iwec Gabriel/V1 yumes}}$
 
-$\color{#71A4B0}{\text{I love my friends my partner they are very special to me}}$ $\color{#71A4B0}{\text{they make me happy everytime!}}$
+$\color{#71A4B0}{\text{I love my friends my partner they are very special to me}}$ $\color{#71A4B0}{\text{they make me happy everytime ily guys}}$
  
  <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/d53d902dcfba8c0fcde5ffa14874d2a9513ad7f9/3dgifmaker98395.gif" width="90" alt="Description of image">
 
