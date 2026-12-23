@@ -1,3 +1,4 @@
+Wipp
 <div align="center">
 
 ![alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9b2497152f04e9db994140de8cc4955b3b2ef60b/Tumblr_l_649274067333025.gif) ![alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9b2497152f04e9db994140de8cc4955b3b2ef60b/Tumblr_l_649272509862872.gif)
@@ -6,22 +7,11 @@
 
 
 <p align="center">
-  <img src="https://hits.sh/github.com/Supreme-Angel/Supreme-Angel.svg?style=plastic&label=Machines&extraCount=120&color=64b6bd&labelColor=1f3551&logo=Slig)](https://hits.sh/github.com/Supreme-Angel/Supreme-Angel/" alt="Hits">
+  <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/217ab8e514159baf0d93f03efd1b67daaa33d861/Untitled189_20261223224022.png" alt="Hits">
 </p>
 
 ![Alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9d8c098736de737496ed2a3521879b9d8be22b02/3dgifmaker79928.gif)
- $\color{#71A4B0}{\text{spinning gabriel yo thats me}}$
 
- $\color{#71A4B0}{\text{hello I am autistic bare with me.}}$ $\color{#71A4B0}{\text{so pls if I have any dni}}$ $\color{#71A4B0}{\text{do the rights to leave me alone.}}$ $\color{#71A4B0}{\text{I'm also up to making friends but}}$ $\color{#71A4B0}{\text{im not much of a talker I rather cuddle or offtab,}}$ $\color{#71A4B0}{\text{unless smth interesting is happening}}$
-
-$\color{#71A4B0}{\text{I like to go on docks to roleplay,}}$ $\color{#71A4B0}{\text{im a cuddle lover person,}}$ $\color{#71A4B0}{\text{I like blood fueled machine like V1 and V2 ultrakill.}}$ $\color{#71A4B0}{\text{iwec Gabriel/V1 yumes}}$
-
-$\color{#71A4B0}{\text{I love my friends my partner they are very special to me}}$ $\color{#71A4B0}{\text{they make me happy everytime ily guys}}$
- 
- <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/d53d902dcfba8c0fcde5ffa14874d2a9513ad7f9/3dgifmaker98395.gif" width="90" alt="Description of image">
-
-
-<div align="center">
 
 [AtaBook](https://sweetbloodyx.atabook.org/) ✦ [Pronouns](https://pronouns.cc/@Supreme-Angel) ✦ [guns lol](https://guns.lol/supremeangel) ✦ [Straw](https://gabriel-ultrakill.straw.page)
 
