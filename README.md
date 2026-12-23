@@ -10,9 +10,6 @@ Wipp
   <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/217ab8e514159baf0d93f03efd1b67daaa33d861/Untitled189_20261223224022.png" alt="Hits">
 </p>
 
-![Alt text](https://github.com/Supreme-Angel/Supreme-Angel/blob/9d8c098736de737496ed2a3521879b9d8be22b02/3dgifmaker79928.gif)
-
-
 [AtaBook](https://sweetbloodyx.atabook.org/) ✦ [Pronouns](https://pronouns.cc/@Supreme-Angel) ✦ [guns lol](https://guns.lol/supremeangel) ✦ [Straw](https://gabriel-ultrakill.straw.page)
 
 <details>
