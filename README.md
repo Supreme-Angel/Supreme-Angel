@@ -26,7 +26,7 @@
 
 $\color{#B5FCFF}{\text{readmd looks}}$ $\color{#B5FCFF}{\text{better in dark mode}}$
 
-<img align="right" width="200" src="https://github.com/Supreme-Angel/Supreme-Angel/blob/17432ae81d462ed9ebc4c253a75d6408834477c2/Untitled192_20261223224559.png" alt="Description">
+<img align="right" width="400" src="https://github.com/Supreme-Angel/Supreme-Angel/blob/17432ae81d462ed9ebc4c253a75d6408834477c2/Untitled192_20261223224559.png" alt="Description">
 
 $\color{#B5FCFF}{\text{C+h Encouraged}}$ $\color{#B5FCFF}{\text{unless dni}}$ $\color{#B5FCFF}{\text{stated in game name}}$
 
