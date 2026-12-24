@@ -23,9 +23,7 @@
   $\color{#B5FCFF}{\text{Gabriel ultrakill Fan n' Kin}}$
 </p>
 
-$\color{#B5FCFF}{\text{C+h Encouraged unless a dni stated in game name }}$
-   
-   
+$\color{#B5FCFF}{\text{C+h Encouraged unless a dni stated in game name }}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ$\color{#B5FCFF}{\text{Bmf bro}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ$\color{#B5FCFF}{\text{iwec Gabriel yumes/double kins}}$
    
    
 
