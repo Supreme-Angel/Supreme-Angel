@@ -63,6 +63,8 @@ $\color{#FF995A}{\text{Don Quixote Limbus Company}}$
 $\color{#88CEE4}{\text{Climber law of talos/endzone}}$
 
 $\color{#EF1B34}{\text{EGO working hours}}$
+
+$\color{#A3A3A3}{\text{Ouriel Boisvert}}$
   
 </details>
 
