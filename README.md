@@ -1,6 +1,7 @@
 <p align="center">
   <a href="<a href="https://hits.sh/github.com/Supreme-Angel/"><img alt="Hits" src="https://hits.sh/github.com/Supreme-Angel.svg?extraCount=4173&color=66aab2&labelColor=e2e2a6&logo=base64"/></a></a>
 </p>
+    
 
 
 
@@ -29,7 +30,8 @@ $\color{#B5FCFF}{\text{C+h Encouraged}}$ $\color{#B5FCFF}{\text{unless dni}}$ $\
 
 $\color{#B5FCFF}{\text{autistic , give up space}}$ $\color{#B5FCFF}{\text{if either have iwec in name}}$
 
-   
+
+
 
 [AtaBook](https://sweetbloodyx.atabook.org/) ✦ [Pronouns](https://pronouns.cc/@Supreme-Angel) ✦ [guns lol](https://guns.lol/supremeangel) ✦ [Straw](https://gabriel-ultrakill.straw.page)
 
