@@ -23,16 +23,13 @@
   $\color{#B5FCFF}{\text{Gabriel ultrakill Fan n' Kin}}$
 </p>
 
-$\color{#B5FCFF}{\text{C+h Encouraged unless a dni stated in game name }}$
+$\color{#B5FCFF}{\text{readmd looks}}$ $\color{#B5FCFF}{\text{better in dark mode}}$
 
-$\color{#B5FCFF{\text{Bmf bro}}$
+$\color{#B5FCFF}{\text{C+h Encouraged}}$ $\color{#B5FCFF}{\text{unless dni}}$ $\color{#B5FCFF}{\text{stated in game name}}$
 
-$\color{#B5FCFF}{\text{iwec Gabriel yumes/double kins}}$
+$\color{#B5FCFF}{\text{autistic , give up space}}$ $\color{#B5FCFF}{\text{if either have iwec in name}}$
+
    
-   
-
-
-
 
 [AtaBook](https://sweetbloodyx.atabook.org/) ✦ [Pronouns](https://pronouns.cc/@Supreme-Angel) ✦ [guns lol](https://guns.lol/supremeangel) ✦ [Straw](https://gabriel-ultrakill.straw.page)
 
