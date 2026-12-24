@@ -17,7 +17,16 @@
   <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/217ab8e514159baf0d93f03efd1b67daaa33d861/Untitled189_20261223224022.png" alt="Hits">
 </p>
 
-   $\color{#B5FCFF}{\text{ Gabe / Gabriel }}$
+  <h1 align="center">$\color{#B5FCFF}{\text{ Gabe / Gabriel }}$</h1>
+
+<p align="center">
+  $\color{#B5FCFF}{\text{Gabriel ultrakill Fan n' Kin}}$
+</p>
+$\color{#B5FCFF}{\text{C+h Encouraged unless a dni stated in game name}}$
+   
+   
+   
+   
 
 
 
