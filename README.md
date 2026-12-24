@@ -17,7 +17,7 @@
   <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/217ab8e514159baf0d93f03efd1b67daaa33d861/Untitled189_20261223224022.png" alt="Hits">
 </p>
 
-$\color{#B5FCFF}{\text{ still wip ok }}$
+   $\color{#B5FCFF}{\text{ Gabe / Gabriel }}$
 
 
 
