@@ -24,7 +24,7 @@
   $\color{#B5FCFF}{\text{Gabriel ultrakill Fan n' Kin}}$
 </p>
 
-$\color{#B5FCFF}{\text{readmd looks}}$ $\color{#B5FCFF}{\text{13 below / 18+ above iwc}}$
+$\color{#B5FCFF}{\text{13 below / 18+ above iwc}}$
 
 <img align="right" width="400" src="https://github.com/Supreme-Angel/Supreme-Angel/blob/17432ae81d462ed9ebc4c253a75d6408834477c2/Untitled192_20261223224559.png" alt="Description">
 
