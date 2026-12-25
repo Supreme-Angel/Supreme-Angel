@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="<a href="https://hits.sh/github.com/Supreme-Angel/"><img alt="Hits" src="https://hits.sh/github.com/Supreme-Angel.svg?style=plastic&label=Machines&extraCount=4300&color=a1cae0&labelColor=dfe09a&logo=base64"/></a>"/></a></a>
+  <a href="<a href="https://hits.sh/github.com/Supreme-Angel/"><img alt="Hits" src="https://hits.sh/github.com/Supreme-Angel.svg?style=plastic&label=Machines&extraCount=4300&color=a4d9fa&labelColor=dfe09a&logo=base64"/></a>"/></a></a>
 </p>
     
 
