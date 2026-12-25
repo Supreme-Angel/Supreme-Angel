@@ -25,11 +25,9 @@
 </p>
 
 $\color{#B5FCFF}{\text{13 below / 18+ above iwc}}$
-
 <img align="right" width="400" src="https://github.com/Supreme-Angel/Supreme-Angel/blob/17432ae81d462ed9ebc4c253a75d6408834477c2/Untitled192_20261223224559.png" alt="Description">
 
 $\color{#B5FCFF}{\text{C+h Encouraged}}$ $\color{#B5FCFF}{\text{unless dni}}$ $\color{#B5FCFF}{\text{stated in game name}}$
-
 $\color{#B5FCFF}{\text{autistic , give up space}}$ $\color{#B5FCFF}{\text{if either have iwec in name}}$
 
 
