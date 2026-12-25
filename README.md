@@ -18,17 +18,17 @@
   <img src="https://github.com/Supreme-Angel/Supreme-Angel/blob/217ab8e514159baf0d93f03efd1b67daaa33d861/Untitled189_20261223224022.png" alt="Hits">
 </p>
 
-  <h1 align="center">$\color{#B5FCFF}{\text{ Gabe / Gabriel }}$</h1>
+  <h1 align="center">$\color{#95A5C0}{\text{ Gabe / Gabriel }}$</h1>
 
 <p align="center">
-  $\color{#B5FCFF}{\text{Gabriel ultrakill Fan n' Kin}}$
+  $\color{#95A5C0}{\text{Gabriel ultrakill Fan n' Kin}}$
 </p>
 
-$\color{#B5FCFF}{\text{13 below / 18+ above iwc}}$
+$\color{#95A5C0}{\text{13 below / 18+ above iwc}}$
 <img align="right" width="400" src="https://github.com/Supreme-Angel/Supreme-Angel/blob/17432ae81d462ed9ebc4c253a75d6408834477c2/Untitled192_20261223224559.png" alt="Description">
 
-$\color{#B5FCFF}{\text{C+h Encouraged}}$ $\color{#B5FCFF}{\text{unless dni}}$ $\color{#B5FCFF}{\text{stated in game name}}$
-$\color{#B5FCFF}{\text{autistic , give up space}}$ $\color{#B5FCFF}{\text{if either have iwec in name}}$
+$\color{#95A5C0}{\text{C+h Encouraged}}$ $\color{#B5FCFF}{\text{unless dni}}$ $\color{#B5FCFF}{\text{stated in game name}}$ $\color{#95A5C0}{\text{usually the one whos}}$ $\color{#95A5C0}{\text{scared to int and c+h first}}$
+$\color{#95A5C0}{\text{autistic , give up space}}$ $\color{#B5FCFF}{\text{if either have iwec in name}}$
 
 
 
