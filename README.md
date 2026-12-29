@@ -22,7 +22,7 @@
   <h1 align="center">$\color{#FFE68D}{\text{ gᥲᑲᥱ/gᥲᑲrіᥱᥣ }}$</h1>
 
 <p align="center">
-  $\color{#FFE68D}{\text{gᥲᑲrіᥱᥣ ᵁˡᵗʳᵃᵏᶦˡˡ 𝗳𝗶𝗰𝗸𝘁𝗶𝗼𝗻𝗸𝗶𝗻}}$
+  $\color{#FFE68D}{\text{𝗧𝗵𝗲 gᥲᑲrіᥱᥣ ᵁˡᵗʳᵃᵏᶦˡˡ 𝗢𝗳 𝗣𝗼𝗻𝘆 𝗧𝗼𝘄𝗻}}$
 </p>
 
 $\color{#95A5C0}{\text{𝟭𝟯 𝗯𝗲𝗹𝗼𝘄 / 𝟭𝟴+ 𝗮𝗯𝗼𝘃𝗲 𝗜𝘄𝗰}}$
