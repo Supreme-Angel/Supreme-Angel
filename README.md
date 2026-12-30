@@ -26,7 +26,7 @@
 </p>
 
 $\color{#95A5C0}{\text{𝟭𝟯 𝗯𝗲𝗹𝗼𝘄 / 𝟭𝟴+ 𝗮𝗯𝗼𝘃𝗲 𝗜𝘄𝗰}}$
-<img align="right" width="300" src="https://github.com/Supreme-Angel/Supreme-Angel/blob/17432ae81d462ed9ebc4c253a75d6408834477c2/Untitled192_20261223224559.png" alt="Description">
+<img align="right" width="200" src="https://github.com/Supreme-Angel/Supreme-Angel/blob/17432ae81d462ed9ebc4c253a75d6408834477c2/Untitled192_20261223224559.png" alt="Description">
 
 $\color{#95A5C0}{\text{𝗖+𝗛 ᥱᥒᥴ᥆ᥙrᥲgᥱძ}}$ $\color{#B5FCFF}{\text{𝗨𝗻𝗹𝗲𝘀𝘀 𝗱𝗻𝗶}}$ $\color{#B5FCFF}{\text{𝘀𝘁𝗮𝘁𝗲𝗱 𝗶𝗻 𝗴𝗮𝗺𝗲 𝗻𝗮𝗺𝗲}}$ $\color{#95A5C0}{\text{ᥙsᥙᥲᥣᥣᥡ 𝗍һᥱ ᥆ᥒᥱ ᥕһ᥆'s }}$ $\color{#95A5C0}{\text{sᥴᥲrᥱძ 𝗍᥆ іᥒ𝗍 ᥲᥒძ ᥴ+һ 𝖿іrs𝗍}}$
 $\color{#95A5C0}{\text{𝗔𝘂𝘁𝗶𝘀𝘁𝗶𝗰}}$ $\color{#B5FCFF}{\text{s᥆ іᥕᥱᥴ m᥆s𝗍 ᥆𝖿 𝗍һᥱ 𝗍іmᥱ}}$
